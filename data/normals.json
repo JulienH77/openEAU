@@ -1233,5 +1233,15 @@
     "normal_m3s": 254.139,
     "sample_size": 2,
     "month": 12
+  },
+  "O704000201": {
+    "normal_m3s": 0.039999999999999994,
+    "sample_size": 40,
+    "month": 12
+  },
+  "O312102201": {
+    "normal_m3s": 0.0155,
+    "sample_size": 36,
+    "month": 12
   }
 }
