@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:48:30.610194+00:00",
+  "updated": "2026-12-10T03:46:34.678875+00:00",
   "count": 355,
   "stations": [
     {
@@ -1164,8 +1164,8 @@
       "river": "la Loire",
       "city": "TOURS",
       "department": "INDRE-ET-LOIRE",
-      "lat": 47.397838186,
-      "lon": 0.697735013,
+      "lat": 47.397758078,
+      "lon": 0.699288162,
       "importance": 1,
       "zero_scale_m": 42.951,
       "zero_scale_datum": null,
