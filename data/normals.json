@@ -1,928 +1,928 @@
 {
   "P165001001": {
-    "normal_m3s": 191.869,
-    "sample_size": 78,
-    "month": 12
+    "normal_m3s": 215.3875,
+    "sample_size": 80,
+    "month": 1
   },
   "P230001001": {
-    "normal_m3s": 236.16,
-    "sample_size": 94,
-    "month": 12
+    "normal_m3s": 276.74699999999996,
+    "sample_size": 96,
+    "month": 1
   },
   "P122000101": {
-    "normal_m3s": 123.002,
-    "sample_size": 96,
-    "month": 12
+    "normal_m3s": 148.913,
+    "sample_size": 98,
+    "month": 1
   },
   "P163001001": {
-    "normal_m3s": 186.258,
-    "sample_size": 130,
-    "month": 12
+    "normal_m3s": 215.88150000000002,
+    "sample_size": 132,
+    "month": 1
   },
   "P206000101": {
-    "normal_m3s": 217.832,
-    "sample_size": 112,
-    "month": 12
+    "normal_m3s": 261.143,
+    "sample_size": 113,
+    "month": 1
   },
   "P135001001": {
-    "normal_m3s": 148.997,
-    "sample_size": 147,
-    "month": 12
+    "normal_m3s": 169.849,
+    "sample_size": 149,
+    "month": 1
   },
   "P001001001": {
-    "normal_m3s": 4.259,
-    "sample_size": 150,
-    "month": 12
+    "normal_m3s": 4.2925,
+    "sample_size": 152,
+    "month": 1
   },
   "P018000101": {
-    "normal_m3s": 29.7695,
+    "normal_m3s": 34.0125,
     "sample_size": 144,
-    "month": 12
+    "month": 1
   },
   "P238001001": {
-    "normal_m3s": 259.784,
-    "sample_size": 150,
-    "month": 12
+    "normal_m3s": 297.032,
+    "sample_size": 154,
+    "month": 1
   },
   "P258001001": {
-    "normal_m3s": 261.248,
+    "normal_m3s": 330.542,
     "sample_size": 38,
-    "month": 12
+    "month": 1
   },
   "P500000201": {
-    "normal_m3s": 382.498,
-    "sample_size": 18,
-    "month": 12
+    "normal_m3s": 430.3435,
+    "sample_size": 20,
+    "month": 1
   },
   "P532001001": {
-    "normal_m3s": 371.824,
+    "normal_m3s": 418.0545,
     "sample_size": 36,
-    "month": 12
+    "month": 1
   },
   "P514001001": {
-    "normal_m3s": 370.1395,
-    "sample_size": 108,
-    "month": 12
+    "normal_m3s": 429.184,
+    "sample_size": 114,
+    "month": 1
   },
   "P555001001": {
-    "normal_m3s": 382.4575,
+    "normal_m3s": 424.7405,
     "sample_size": 60,
-    "month": 12
+    "month": 1
   },
   "O020002001": {
-    "normal_m3s": 40.5075,
-    "sample_size": 84,
-    "month": 12
+    "normal_m3s": 44.993,
+    "sample_size": 86,
+    "month": 1
   },
   "O001004003": {
-    "normal_m3s": 13.691,
+    "normal_m3s": 13.161,
     "sample_size": 111,
-    "month": 12
+    "month": 1
   },
   "O029003001": {
-    "normal_m3s": 38.912,
+    "normal_m3s": 41.265,
     "sample_size": 42,
-    "month": 12
+    "month": 1
   },
   "O080001001": {
-    "normal_m3s": 89.408,
-    "sample_size": 38,
-    "month": 12
+    "normal_m3s": 87.5785,
+    "sample_size": 40,
+    "month": 1
   },
   "O060003001": {
-    "normal_m3s": 107.34899999999999,
-    "sample_size": 84,
-    "month": 12
+    "normal_m3s": 112.5985,
+    "sample_size": 88,
+    "month": 1
   },
   "O200001001": {
-    "normal_m3s": 150.594,
-    "sample_size": 213,
-    "month": 12
+    "normal_m3s": 172.80450000000002,
+    "sample_size": 216,
+    "month": 1
   },
   "O640001001": {
-    "normal_m3s": 400.231,
-    "sample_size": 44,
-    "month": 12
+    "normal_m3s": 494.975,
+    "sample_size": 50,
+    "month": 1
   },
   "O919001001": {
-    "normal_m3s": 689.541,
+    "normal_m3s": 715.618,
     "sample_size": 26,
-    "month": 12
+    "month": 1
   },
   "O614001001": {
-    "normal_m3s": 353.475,
-    "sample_size": 160,
-    "month": 12
+    "normal_m3s": 511.586,
+    "sample_size": 162,
+    "month": 1
   },
   "O909001001": {
-    "normal_m3s": 571.4224999999999,
-    "sample_size": 72,
-    "month": 12
+    "normal_m3s": 762.919,
+    "sample_size": 74,
+    "month": 1
   },
   "O900001002": {
-    "normal_m3s": 682.206,
-    "sample_size": 87,
-    "month": 12
+    "normal_m3s": 813.0,
+    "sample_size": 90,
+    "month": 1
   },
   "K001872301": {
-    "normal_m3s": 2.1685,
-    "sample_size": 146,
-    "month": 12
+    "normal_m3s": 1.895,
+    "sample_size": 148,
+    "month": 1
   },
   "K002000101": {
-    "normal_m3s": 6.7780000000000005,
+    "normal_m3s": 6.0565,
     "sample_size": 88,
-    "month": 12
+    "month": 1
   },
   "K010002010": {
-    "normal_m3s": 3.9450000000000003,
-    "sample_size": 84,
-    "month": 12
+    "normal_m3s": 4.093,
+    "sample_size": 88,
+    "month": 1
   },
   "K060001001": {
-    "normal_m3s": 35.59,
+    "normal_m3s": 38.126,
     "sample_size": 22,
-    "month": 12
+    "month": 1
   },
   "K026001002": {
-    "normal_m3s": 15.681,
-    "sample_size": 146,
-    "month": 12
+    "normal_m3s": 16.197,
+    "sample_size": 148,
+    "month": 1
   },
   "K055001010": {
-    "normal_m3s": 39.706500000000005,
-    "sample_size": 152,
-    "month": 12
+    "normal_m3s": 43.071,
+    "sample_size": 154,
+    "month": 1
   },
   "K069001001": {
-    "normal_m3s": 48.975,
+    "normal_m3s": 58.481,
     "sample_size": 86,
-    "month": 12
+    "month": 1
   },
   "K070001020": {
-    "normal_m3s": 53.244,
-    "sample_size": 60,
-    "month": 12
+    "normal_m3s": 59.688,
+    "sample_size": 62,
+    "month": 1
   },
   "K091001010": {
-    "normal_m3s": 57.241,
-    "sample_size": 175,
-    "month": 12
+    "normal_m3s": 82.065,
+    "sample_size": 177,
+    "month": 1
   },
   "K118001010": {
-    "normal_m3s": 92.419,
-    "sample_size": 139,
-    "month": 12
+    "normal_m3s": 117.821,
+    "sample_size": 143,
+    "month": 1
   },
   "K190001001": {
-    "normal_m3s": 197.934,
-    "sample_size": 44,
-    "month": 12
+    "normal_m3s": 267.826,
+    "sample_size": 48,
+    "month": 1
   },
   "K144001010": {
-    "normal_m3s": 145.983,
+    "normal_m3s": 195.724,
     "sample_size": 110,
-    "month": 12
+    "month": 1
   },
   "K091001012": {
-    "normal_m3s": 57.241,
-    "sample_size": 175,
-    "month": 12
+    "normal_m3s": 82.065,
+    "sample_size": 177,
+    "month": 1
   },
   "O262002001": {
-    "normal_m3s": 154.573,
+    "normal_m3s": 185.226,
     "sample_size": 107,
-    "month": 12
+    "month": 1
   },
   "K193001010": {
-    "normal_m3s": 215.645,
-    "sample_size": 142,
-    "month": 12
+    "normal_m3s": 280.8175,
+    "sample_size": 144,
+    "month": 1
   },
   "K408001001": {
-    "normal_m3s": 376.44899999999996,
-    "sample_size": 52,
-    "month": 12
+    "normal_m3s": 435.607,
+    "sample_size": 50,
+    "month": 1
   },
   "K400001010": {
-    "normal_m3s": 371.16700000000003,
-    "sample_size": 112,
-    "month": 12
+    "normal_m3s": 456.903,
+    "sample_size": 116,
+    "month": 1
   },
   "K480001001": {
-    "normal_m3s": 389.053,
+    "normal_m3s": 555.934,
     "sample_size": 66,
-    "month": 12
+    "month": 1
   },
   "K490003010": {
-    "normal_m3s": 400.5795,
-    "sample_size": 60,
-    "month": 12
+    "normal_m3s": 543.932,
+    "sample_size": 62,
+    "month": 1
   },
   "K683002001": {
-    "normal_m3s": 465.309,
-    "sample_size": 66,
-    "month": 12
+    "normal_m3s": 680.039,
+    "sample_size": 74,
+    "month": 1
   },
   "K447001001": {
-    "normal_m3s": 397.8065,
-    "sample_size": 140,
-    "month": 12
+    "normal_m3s": 517.9304999999999,
+    "sample_size": 148,
+    "month": 1
   },
   "K435001010": {
-    "normal_m3s": 407.484,
-    "sample_size": 136,
-    "month": 12
+    "normal_m3s": 492.04,
+    "sample_size": 139,
+    "month": 1
   },
   "K418001010": {
-    "normal_m3s": 377.302,
-    "sample_size": 175,
-    "month": 12
+    "normal_m3s": 483.53,
+    "sample_size": 177,
+    "month": 1
   },
   "L800001020": {
-    "normal_m3s": 771.102,
-    "sample_size": 152,
-    "month": 12
+    "normal_m3s": 1008.125,
+    "sample_size": 154,
+    "month": 1
   },
   "L800001030": {
-    "normal_m3s": 771.102,
-    "sample_size": 152,
-    "month": 12
+    "normal_m3s": 1008.125,
+    "sample_size": 154,
+    "month": 1
   },
   "L870001010": {
-    "normal_m3s": 776.957,
+    "normal_m3s": 949.862,
     "sample_size": 22,
-    "month": 12
+    "month": 1
   },
   "L870001020": {
-    "normal_m3s": 776.957,
+    "normal_m3s": 949.862,
     "sample_size": 22,
-    "month": 12
+    "month": 1
   },
   "L870001030": {
-    "normal_m3s": 776.957,
+    "normal_m3s": 949.862,
     "sample_size": 22,
-    "month": 12
+    "month": 1
   },
   "M530001010": {
-    "normal_m3s": 972.24,
-    "sample_size": 152,
-    "month": 12
+    "normal_m3s": 1395.323,
+    "sample_size": 154,
+    "month": 1
   },
   "M530001020": {
-    "normal_m3s": 972.24,
-    "sample_size": 152,
-    "month": 12
+    "normal_m3s": 1395.323,
+    "sample_size": 154,
+    "month": 1
   },
   "M530001030": {
-    "normal_m3s": 972.24,
-    "sample_size": 152,
-    "month": 12
+    "normal_m3s": 1395.323,
+    "sample_size": 154,
+    "month": 1
   },
   "M530001040": {
-    "normal_m3s": 972.24,
-    "sample_size": 152,
-    "month": 12
+    "normal_m3s": 1395.323,
+    "sample_size": 154,
+    "month": 1
   },
   "M800002001": {
-    "normal_m3s": 1032.815,
+    "normal_m3s": 1540.614,
     "sample_size": 31,
-    "month": 12
+    "month": 1
   },
   "F613000102": {
-    "normal_m3s": 95.992,
+    "normal_m3s": 151.04500000000002,
     "sample_size": 28,
-    "month": 12
+    "month": 1
   },
   "F622000402": {
-    "normal_m3s": 126.82749999999999,
-    "sample_size": 64,
-    "month": 12
+    "normal_m3s": 163.106,
+    "sample_size": 66,
+    "month": 1
   },
   "F664000104": {
-    "normal_m3s": 135.56400000000002,
-    "sample_size": 124,
-    "month": 12
+    "normal_m3s": 170.815,
+    "sample_size": 123,
+    "month": 1
   },
   "F664000107": {
-    "normal_m3s": 135.56400000000002,
-    "sample_size": 124,
-    "month": 12
+    "normal_m3s": 170.815,
+    "sample_size": 123,
+    "month": 1
   },
   "H503101001": {
-    "normal_m3s": 12.918,
-    "sample_size": 10,
-    "month": 12
+    "normal_m3s": 13.337499999999999,
+    "sample_size": 12,
+    "month": 1
   },
   "H501102001": {
-    "normal_m3s": 5.583,
+    "normal_m3s": 6.529,
     "sample_size": 86,
-    "month": 12
+    "month": 1
   },
   "H509101002": {
-    "normal_m3s": 54.269999999999996,
-    "sample_size": 114,
-    "month": 12
+    "normal_m3s": 61.48650000000001,
+    "sample_size": 118,
+    "month": 1
   },
   "H520101003": {
-    "normal_m3s": 97.73,
+    "normal_m3s": 122.268,
     "sample_size": 107,
-    "month": 12
+    "month": 1
   },
   "B022001001": {
-    "normal_m3s": 8.149,
+    "normal_m3s": 8.439,
     "sample_size": 110,
-    "month": 12
+    "month": 1
   },
   "B110000001": {
-    "normal_m3s": 17.683,
-    "sample_size": 62,
-    "month": 12
+    "normal_m3s": 23.0565,
+    "sample_size": 64,
+    "month": 1
   },
   "B115001001": {
-    "normal_m3s": 20.270000000000003,
-    "sample_size": 104,
-    "month": 12
+    "normal_m3s": 24.305,
+    "sample_size": 106,
+    "month": 1
   },
   "B134001001": {
-    "normal_m3s": 31.683999999999997,
-    "sample_size": 120,
-    "month": 12
+    "normal_m3s": 37.7555,
+    "sample_size": 122,
+    "month": 1
   },
   "B210000101": {
-    "normal_m3s": 30.386499999999998,
-    "sample_size": 20,
-    "month": 12
+    "normal_m3s": 45.358,
+    "sample_size": 22,
+    "month": 1
   },
   "B213001001": {
-    "normal_m3s": 35.317,
+    "normal_m3s": 51.815,
     "sample_size": 62,
-    "month": 12
+    "month": 1
   },
   "B222001001": {
-    "normal_m3s": 41.551,
+    "normal_m3s": 59.826,
     "sample_size": 116,
-    "month": 12
+    "month": 1
   },
   "B301001001": {
-    "normal_m3s": 50.62,
-    "sample_size": 54,
-    "month": 12
+    "normal_m3s": 88.211,
+    "sample_size": 58,
+    "month": 1
   },
   "B502001001": {
-    "normal_m3s": 111.775,
-    "sample_size": 62,
-    "month": 12
+    "normal_m3s": 170.0625,
+    "sample_size": 60,
+    "month": 1
   },
   "B315002001": {
-    "normal_m3s": 60.434,
-    "sample_size": 145,
-    "month": 12
+    "normal_m3s": 92.935,
+    "sample_size": 144,
+    "month": 1
   },
   "H507104001": {
-    "normal_m3s": 47.907,
+    "normal_m3s": 60.624,
     "sample_size": 54,
-    "month": 12
+    "month": 1
   },
   "H507105001": {
-    "normal_m3s": 41.068,
+    "normal_m3s": 48.978,
     "sample_size": 50,
-    "month": 12
+    "month": 1
   },
   "B130001001": {
-    "normal_m3s": 30.854,
+    "normal_m3s": 37.232,
     "sample_size": 58,
-    "month": 12
+    "month": 1
   },
   "B720000001": {
-    "normal_m3s": 226.134,
-    "sample_size": 168,
-    "month": 12
+    "normal_m3s": 304.1095,
+    "sample_size": 170,
+    "month": 1
   },
   "H507101002": {
-    "normal_m3s": 36.742,
+    "normal_m3s": 40.17,
     "sample_size": 191,
-    "month": 12
+    "month": 1
   },
   "B720000002": {
-    "normal_m3s": 226.134,
-    "sample_size": 168,
-    "month": 12
+    "normal_m3s": 304.1095,
+    "sample_size": 170,
+    "month": 1
   },
   "A402061001": {
-    "normal_m3s": 4.952,
+    "normal_m3s": 5.024,
     "sample_size": 102,
-    "month": 12
+    "month": 1
   },
   "A405062001": {
-    "normal_m3s": 10.3895,
-    "sample_size": 112,
-    "month": 12
+    "normal_m3s": 10.385,
+    "sample_size": 110,
+    "month": 1
   },
   "A420063001": {
-    "normal_m3s": 36.917,
-    "sample_size": 137,
-    "month": 12
+    "normal_m3s": 37.724500000000006,
+    "sample_size": 140,
+    "month": 1
   },
   "A455000201": {
-    "normal_m3s": 60.427,
-    "sample_size": 22,
-    "month": 12
+    "normal_m3s": 75.6525,
+    "sample_size": 24,
+    "month": 1
   },
   "A420063002": {
-    "normal_m3s": 36.917,
-    "sample_size": 137,
-    "month": 12
+    "normal_m3s": 37.724500000000006,
+    "sample_size": 140,
+    "month": 1
   },
   "A443064001": {
-    "normal_m3s": 56.632,
-    "sample_size": 122,
-    "month": 12
+    "normal_m3s": 55.488,
+    "sample_size": 123,
+    "month": 1
   },
   "A511061001": {
-    "normal_m3s": 69.379,
-    "sample_size": 100,
-    "month": 12
+    "normal_m3s": 72.967,
+    "sample_size": 104,
+    "month": 1
   },
   "A550061001": {
-    "normal_m3s": 80.495,
+    "normal_m3s": 89.51849999999999,
     "sample_size": 76,
-    "month": 12
+    "month": 1
   },
   "A573061001": {
-    "normal_m3s": 89.948,
-    "sample_size": 130,
-    "month": 12
+    "normal_m3s": 102.972,
+    "sample_size": 134,
+    "month": 1
   },
   "A850061001": {
-    "normal_m3s": 188.3615,
-    "sample_size": 88,
-    "month": 12
+    "normal_m3s": 258.623,
+    "sample_size": 90,
+    "month": 1
   },
   "B700001002": {
-    "normal_m3s": 208.483,
-    "sample_size": 14,
-    "month": 12
+    "normal_m3s": 268.278,
+    "sample_size": 11,
+    "month": 1
   },
   "A793061002": {
-    "normal_m3s": 169.8175,
+    "normal_m3s": 204.13850000000002,
     "sample_size": 128,
-    "month": 12
+    "month": 1
   },
   "A040000101": {
-    "normal_m3s": 966.7794999999999,
+    "normal_m3s": 999.6914999999999,
     "sample_size": 4,
-    "month": 12
+    "month": 1
   },
   "A021005050": {
-    "normal_m3s": 821.523,
-    "sample_size": 26,
-    "month": 12
+    "normal_m3s": 888.2850000000001,
+    "sample_size": 24,
+    "month": 1
   },
   "A060005050": {
-    "normal_m3s": 831.181,
+    "normal_m3s": 1002.807,
     "sample_size": 22,
-    "month": 12
+    "month": 1
   },
   "A061005051": {
-    "normal_m3s": 923.476,
+    "normal_m3s": 1066.154,
     "sample_size": 29,
-    "month": 12
+    "month": 1
   },
   "A355005050": {
-    "normal_m3s": 1026.07,
-    "sample_size": 26,
-    "month": 12
+    "normal_m3s": 1151.437,
+    "sample_size": 24,
+    "month": 1
   },
   "A302009050": {
-    "normal_m3s": 1087.071,
-    "sample_size": 64,
-    "month": 12
+    "normal_m3s": 1119.593,
+    "sample_size": 66,
+    "month": 1
   },
   "A375005050": {
-    "normal_m3s": 1024.961,
+    "normal_m3s": 1174.202,
     "sample_size": 26,
-    "month": 12
+    "month": 1
   },
   "V113000101": {
-    "normal_m3s": 333.201,
+    "normal_m3s": 362.103,
     "sample_size": 14,
-    "month": 12
+    "month": 1
   },
   "V102002001": {
-    "normal_m3s": 305.09,
-    "sample_size": 129,
-    "month": 12
+    "normal_m3s": 322.082,
+    "sample_size": 131,
+    "month": 1
   },
   "V300911301": {
-    "normal_m3s": 662.795,
+    "normal_m3s": 912.049,
     "sample_size": 6,
-    "month": 12
+    "month": 1
   },
   "V163002001": {
-    "normal_m3s": 439.7,
+    "normal_m3s": 453.189,
     "sample_size": 93,
-    "month": 12
+    "month": 1
   },
   "V344000101": {
-    "normal_m3s": 1392.2255,
+    "normal_m3s": 1363.264,
     "sample_size": 4,
-    "month": 12
+    "month": 1
   },
   "V300002001": {
-    "normal_m3s": 618.878,
-    "sample_size": 119,
-    "month": 12
+    "normal_m3s": 653.6245,
+    "sample_size": 116,
+    "month": 1
   },
   "V303002001": {
-    "normal_m3s": 1163.059,
+    "normal_m3s": 1369.665,
     "sample_size": 59,
-    "month": 12
+    "month": 1
   },
   "V300002003": {
-    "normal_m3s": 618.878,
-    "sample_size": 119,
-    "month": 12
+    "normal_m3s": 653.6245,
+    "sample_size": 116,
+    "month": 1
   },
   "V401001001": {
-    "normal_m3s": 1466.564,
+    "normal_m3s": 1672.581,
     "sample_size": 95,
-    "month": 12
+    "month": 1
   },
   "V457001001": {
-    "normal_m3s": 236.369,
-    "sample_size": 40,
-    "month": 12
+    "normal_m3s": 239.0335,
+    "sample_size": 44,
+    "month": 1
   },
   "V453001001": {
-    "normal_m3s": 1630.3835,
-    "sample_size": 96,
-    "month": 12
+    "normal_m3s": 1800.374,
+    "sample_size": 95,
+    "month": 1
   },
   "V513101001": {
-    "normal_m3s": 370.963,
-    "sample_size": 74,
-    "month": 12
+    "normal_m3s": 461.9675,
+    "sample_size": 76,
+    "month": 1
   },
   "V523401103": {
-    "normal_m3s": 1935.593,
+    "normal_m3s": 2408.992,
     "sample_size": 1,
-    "month": 12
+    "month": 1
   },
   "V548000101": {
-    "normal_m3s": 1821.776,
+    "normal_m3s": 1869.036,
     "sample_size": 26,
-    "month": 12
+    "month": 1
   },
   "V730000202": {
-    "normal_m3s": 219.037,
+    "normal_m3s": 230.562,
     "sample_size": 35,
-    "month": 12
+    "month": 1
   },
   "V730000302": {
-    "normal_m3s": 1804.777,
-    "sample_size": 29,
-    "month": 12
+    "normal_m3s": 1802.557,
+    "sample_size": 27,
+    "month": 1
   },
   "U002001001": {
-    "normal_m3s": 4.812,
-    "sample_size": 78,
-    "month": 12
+    "normal_m3s": 5.6065000000000005,
+    "sample_size": 80,
+    "month": 1
   },
   "U082001001": {
-    "normal_m3s": 136.32600000000002,
-    "sample_size": 40,
-    "month": 12
+    "normal_m3s": 154.038,
+    "sample_size": 50,
+    "month": 1
   },
   "U112001001": {
-    "normal_m3s": 165.223,
-    "sample_size": 54,
-    "month": 12
+    "normal_m3s": 213.221,
+    "sample_size": 58,
+    "month": 1
   },
   "U023001001": {
-    "normal_m3s": 26.680500000000002,
-    "sample_size": 124,
-    "month": 12
+    "normal_m3s": 29.506,
+    "sample_size": 126,
+    "month": 1
   },
   "U061001001": {
-    "normal_m3s": 86.6,
+    "normal_m3s": 102.74549999999999,
     "sample_size": 124,
-    "month": 12
+    "month": 1
   },
   "U142001001": {
-    "normal_m3s": 211.637,
-    "sample_size": 122,
-    "month": 12
+    "normal_m3s": 268.25649999999996,
+    "sample_size": 124,
+    "month": 1
   },
   "U312001001": {
-    "normal_m3s": 477.048,
+    "normal_m3s": 580.265,
     "sample_size": 50,
-    "month": 12
+    "month": 1
   },
   "U331001001": {
-    "normal_m3s": 513.042,
-    "sample_size": 50,
-    "month": 12
+    "normal_m3s": 553.531,
+    "sample_size": 62,
+    "month": 1
   },
   "U471001003": {
-    "normal_m3s": 587.24,
-    "sample_size": 52,
-    "month": 12
+    "normal_m3s": 714.648,
+    "sample_size": 51,
+    "month": 1
   },
   "U430001001": {
-    "normal_m3s": 529.403,
-    "sample_size": 140,
-    "month": 12
+    "normal_m3s": 622.145,
+    "sample_size": 144,
+    "month": 1
   },
   "F240000104": {
-    "normal_m3s": 80.20150000000001,
-    "sample_size": 68,
-    "month": 12
+    "normal_m3s": 117.526,
+    "sample_size": 69,
+    "month": 1
   },
   "F490000104": {
-    "normal_m3s": 262.714,
+    "normal_m3s": 325.355,
     "sample_size": 101,
-    "month": 12
+    "month": 1
   },
   "F490000105": {
-    "normal_m3s": 262.714,
+    "normal_m3s": 325.355,
     "sample_size": 101,
-    "month": 12
+    "month": 1
   },
   "F700000112": {
-    "normal_m3s": 415.473,
-    "sample_size": 110,
-    "month": 12
+    "normal_m3s": 582.0275,
+    "sample_size": 114,
+    "month": 1
   },
   "F700000102": {
-    "normal_m3s": 415.473,
-    "sample_size": 110,
-    "month": 12
+    "normal_m3s": 582.0275,
+    "sample_size": 114,
+    "month": 1
   },
   "H002001001": {
-    "normal_m3s": 5.0705,
+    "normal_m3s": 5.484500000000001,
     "sample_size": 44,
-    "month": 12
+    "month": 1
   },
   "H010001001": {
-    "normal_m3s": 7.5015,
+    "normal_m3s": 8.012,
     "sample_size": 116,
-    "month": 12
+    "month": 1
   },
   "H010002001": {
-    "normal_m3s": 15.745,
+    "normal_m3s": 18.173,
     "sample_size": 118,
-    "month": 12
+    "month": 1
   },
   "H080001201": {
-    "normal_m3s": 18.783,
-    "sample_size": 86,
-    "month": 12
+    "normal_m3s": 18.851,
+    "sample_size": 90,
+    "month": 1
   },
   "H040001001": {
-    "normal_m3s": 37.757,
-    "sample_size": 152,
-    "month": 12
+    "normal_m3s": 44.912,
+    "sample_size": 154,
+    "month": 1
   },
   "H300000201": {
-    "normal_m3s": 515.452,
-    "sample_size": 30,
-    "month": 12
+    "normal_m3s": 746.5325,
+    "sample_size": 40,
+    "month": 1
   },
   "H170001001": {
-    "normal_m3s": 91.211,
+    "normal_m3s": 111.0705,
     "sample_size": 88,
-    "month": 12
+    "month": 1
   },
   "H081001002": {
-    "normal_m3s": 38.813,
+    "normal_m3s": 41.021,
     "sample_size": 128,
-    "month": 12
+    "month": 1
   },
   "H320000104": {
-    "normal_m3s": 615.613,
-    "sample_size": 87,
-    "month": 12
+    "normal_m3s": 748.065,
+    "sample_size": 89,
+    "month": 1
   },
   "H322011001": {
-    "normal_m3s": 535.0,
+    "normal_m3s": 709.0325,
     "sample_size": 72,
-    "month": 12
+    "month": 1
   },
   "R002001002": {
-    "normal_m3s": 0.936,
+    "normal_m3s": 1.604,
     "sample_size": 84,
-    "month": 12
+    "month": 1
   },
   "R011002001": {
-    "normal_m3s": 5.564,
-    "sample_size": 84,
-    "month": 12
+    "normal_m3s": 7.999,
+    "sample_size": 86,
+    "month": 1
   },
   "R234001001": {
-    "normal_m3s": 54.7995,
-    "sample_size": 44,
-    "month": 12
+    "normal_m3s": 81.93299999999999,
+    "sample_size": 48,
+    "month": 1
   },
   "R011001001": {
-    "normal_m3s": 7.175,
-    "sample_size": 107,
-    "month": 12
+    "normal_m3s": 9.262,
+    "sample_size": 110,
+    "month": 1
   },
   "R202001002": {
-    "normal_m3s": 24.627,
-    "sample_size": 94,
-    "month": 12
+    "normal_m3s": 35.907,
+    "sample_size": 106,
+    "month": 1
   },
   "R222001003": {
-    "normal_m3s": 38.413,
+    "normal_m3s": 58.213499999999996,
     "sample_size": 96,
-    "month": 12
+    "month": 1
   },
   "R314001001": {
-    "normal_m3s": 54.861000000000004,
-    "sample_size": 18,
-    "month": 12
+    "normal_m3s": 81.158,
+    "sample_size": 17,
+    "month": 1
   },
   "R307001002": {
-    "normal_m3s": 69.103,
-    "sample_size": 54,
-    "month": 12
+    "normal_m3s": 96.1585,
+    "sample_size": 60,
+    "month": 1
   },
   "R520001001": {
-    "normal_m3s": 58.371,
-    "sample_size": 17,
-    "month": 12
+    "normal_m3s": 140.36849999999998,
+    "sample_size": 18,
+    "month": 1
   },
   "R523001002": {
-    "normal_m3s": 88.841,
+    "normal_m3s": 162.919,
     "sample_size": 6,
-    "month": 12
+    "month": 1
   },
   "R423001001": {
-    "normal_m3s": 81.279,
+    "normal_m3s": 119.34,
     "sample_size": 53,
-    "month": 12
+    "month": 1
   },
   "K509090001": {
-    "normal_m3s": 7.757,
-    "sample_size": 128,
-    "month": 12
+    "normal_m3s": 8.627,
+    "sample_size": 134,
+    "month": 1
   },
   "K522090003": {
-    "normal_m3s": 21.491,
-    "sample_size": 59,
-    "month": 12
+    "normal_m3s": 25.52,
+    "sample_size": 67,
+    "month": 1
   },
   "K540092001": {
-    "normal_m3s": 38.5295,
-    "sample_size": 104,
-    "month": 12
+    "normal_m3s": 44.155,
+    "sample_size": 108,
+    "month": 1
   },
   "K548092010": {
-    "normal_m3s": 49.279,
+    "normal_m3s": 36.803,
     "sample_size": 10,
-    "month": 12
+    "month": 1
   },
   "K622091003": {
-    "normal_m3s": 68.009,
+    "normal_m3s": 86.034,
     "sample_size": 26,
-    "month": 12
+    "month": 1
   },
   "K549090001": {
-    "normal_m3s": 36.819,
-    "sample_size": 62,
-    "month": 12
+    "normal_m3s": 50.944,
+    "sample_size": 64,
+    "month": 1
   },
   "K650091001": {
-    "normal_m3s": 87.968,
-    "sample_size": 62,
-    "month": 12
+    "normal_m3s": 116.922,
+    "sample_size": 64,
+    "month": 1
   },
   "K671091001": {
-    "normal_m3s": 99.1905,
+    "normal_m3s": 130.924,
     "sample_size": 52,
-    "month": 12
+    "month": 1
   },
   "U200201001": {
-    "normal_m3s": 2.13,
+    "normal_m3s": 1.835,
     "sample_size": 94,
-    "month": 12
+    "month": 1
   },
   "U201202001": {
-    "normal_m3s": 8.648,
-    "sample_size": 84,
-    "month": 12
+    "normal_m3s": 7.59,
+    "sample_size": 82,
+    "month": 1
   },
   "U201201001": {
-    "normal_m3s": 4.9384999999999994,
-    "sample_size": 132,
-    "month": 12
+    "normal_m3s": 4.347,
+    "sample_size": 134,
+    "month": 1
   },
   "U202202002": {
-    "normal_m3s": 10.035,
+    "normal_m3s": 9.027,
     "sample_size": 78,
-    "month": 12
+    "month": 1
   },
   "U211201001": {
-    "normal_m3s": 28.231,
-    "sample_size": 66,
-    "month": 12
+    "normal_m3s": 27.685499999999998,
+    "sample_size": 68,
+    "month": 1
   },
   "U210201002": {
-    "normal_m3s": 13.7415,
+    "normal_m3s": 14.031,
     "sample_size": 96,
-    "month": 12
+    "month": 1
   },
   "U222200501": {
-    "normal_m3s": 88.103,
+    "normal_m3s": 73.013,
     "sample_size": 34,
-    "month": 12
+    "month": 1
   },
   "U214201001": {
-    "normal_m3s": 40.436499999999995,
-    "sample_size": 132,
-    "month": 12
+    "normal_m3s": 39.229,
+    "sample_size": 134,
+    "month": 1
   },
   "U250201001": {
-    "normal_m3s": 132.007,
+    "normal_m3s": 134.61849999999998,
     "sample_size": 56,
-    "month": 12
+    "month": 1
   },
   "U212201001": {
-    "normal_m3s": 34.307500000000005,
-    "sample_size": 140,
-    "month": 12
+    "normal_m3s": 33.725,
+    "sample_size": 142,
+    "month": 1
   },
   "U222201001": {
-    "normal_m3s": 70.978,
+    "normal_m3s": 70.402,
     "sample_size": 102,
-    "month": 12
+    "month": 1
   },
   "U254201001": {
-    "normal_m3s": 138.5845,
-    "sample_size": 128,
-    "month": 12
+    "normal_m3s": 157.888,
+    "sample_size": 130,
+    "month": 1
   },
   "U251201001": {
-    "normal_m3s": 134.829,
-    "sample_size": 150,
-    "month": 12
+    "normal_m3s": 144.287,
+    "sample_size": 154,
+    "month": 1
   },
   "U240201001": {
-    "normal_m3s": 108.666,
-    "sample_size": 94,
-    "month": 12
+    "normal_m3s": 117.7795,
+    "sample_size": 96,
+    "month": 1
   },
   "U272201001": {
-    "normal_m3s": 235.65300000000002,
+    "normal_m3s": 248.1495,
     "sample_size": 120,
-    "month": 12
+    "month": 1
   },
   "O700151002": {
-    "normal_m3s": 2.097,
-    "sample_size": 88,
-    "month": 12
+    "normal_m3s": 1.685,
+    "sample_size": 90,
+    "month": 1
   },
   "O702153002": {
-    "normal_m3s": 5.244,
-    "sample_size": 106,
-    "month": 12
+    "normal_m3s": 4.670999999999999,
+    "sample_size": 100,
+    "month": 1
   },
   "O702153003": {
-    "normal_m3s": 5.244,
-    "sample_size": 106,
-    "month": 12
+    "normal_m3s": 4.670999999999999,
+    "sample_size": 100,
+    "month": 1
   },
   "O710151001": {
-    "normal_m3s": 16.119,
-    "sample_size": 150,
-    "month": 12
+    "normal_m3s": 18.882,
+    "sample_size": 154,
+    "month": 1
   },
   "O719151001": {
-    "normal_m3s": 43.228,
-    "sample_size": 100,
-    "month": 12
+    "normal_m3s": 49.48,
+    "sample_size": 102,
+    "month": 1
   },
   "O820151001": {
-    "normal_m3s": 186.849,
-    "sample_size": 22,
-    "month": 12
+    "normal_m3s": 202.554,
+    "sample_size": 30,
+    "month": 1
   },
   "O723403101": {
-    "normal_m3s": 29.2405,
-    "sample_size": 148,
-    "month": 12
+    "normal_m3s": 35.2,
+    "sample_size": 150,
+    "month": 1
   },
   "O823153001": {
-    "normal_m3s": 139.215,
-    "sample_size": 71,
-    "month": 12
+    "normal_m3s": 200.334,
+    "sample_size": 76,
+    "month": 1
   },
   "O823153002": {
-    "normal_m3s": 139.215,
-    "sample_size": 71,
-    "month": 12
+    "normal_m3s": 200.334,
+    "sample_size": 76,
+    "month": 1
   },
   "O866151002": {
     "normal_m3s": 112.99,
@@ -930,284 +930,284 @@
     "month": 11
   },
   "O848153003": {
-    "normal_m3s": 150.3145,
-    "sample_size": 54,
-    "month": 12
+    "normal_m3s": 233.0235,
+    "sample_size": 58,
+    "month": 1
   },
   "M302091010": {
-    "normal_m3s": 7.1370000000000005,
+    "normal_m3s": 8.875499999999999,
     "sample_size": 64,
-    "month": 12
+    "month": 1
   },
   "M323091020": {
-    "normal_m3s": 31.565,
-    "sample_size": 46,
-    "month": 12
+    "normal_m3s": 39.221000000000004,
+    "sample_size": 48,
+    "month": 1
   },
   "M306091010": {
-    "normal_m3s": 16.391,
-    "sample_size": 66,
-    "month": 12
+    "normal_m3s": 21.310000000000002,
+    "sample_size": 68,
+    "month": 1
   },
   "M323092010": {
-    "normal_m3s": 29.049999999999997,
-    "sample_size": 114,
-    "month": 12
+    "normal_m3s": 45.191,
+    "sample_size": 115,
+    "month": 1
   },
   "M334091010": {
-    "normal_m3s": 43.497,
-    "sample_size": 110,
-    "month": 12
+    "normal_m3s": 64.24950000000001,
+    "sample_size": 112,
+    "month": 1
   },
   "M360091010": {
-    "normal_m3s": 50.268,
-    "sample_size": 112,
-    "month": 12
+    "normal_m3s": 77.679,
+    "sample_size": 114,
+    "month": 1
   },
   "M363091010": {
-    "normal_m3s": 50.230999999999995,
-    "sample_size": 108,
-    "month": 12
+    "normal_m3s": 79.715,
+    "sample_size": 114,
+    "month": 1
   },
   "M005061020": {
-    "normal_m3s": 8.305499999999999,
-    "sample_size": 104,
-    "month": 12
+    "normal_m3s": 14.1,
+    "sample_size": 105,
+    "month": 1
   },
   "M025061010": {
-    "normal_m3s": 26.554,
-    "sample_size": 95,
-    "month": 12
+    "normal_m3s": 43.19,
+    "sample_size": 98,
+    "month": 1
   },
   "M025061020": {
-    "normal_m3s": 26.554,
-    "sample_size": 95,
-    "month": 12
+    "normal_m3s": 43.19,
+    "sample_size": 98,
+    "month": 1
   },
   "M050061010": {
-    "normal_m3s": 37.7485,
-    "sample_size": 144,
-    "month": 12
+    "normal_m3s": 64.529,
+    "sample_size": 146,
+    "month": 1
   },
   "M068061010": {
-    "normal_m3s": 50.261,
-    "sample_size": 110,
-    "month": 12
+    "normal_m3s": 88.363,
+    "sample_size": 112,
+    "month": 1
   },
   "K163301001": {
-    "normal_m3s": 5.4645,
+    "normal_m3s": 4.702,
     "sample_size": 12,
-    "month": 12
+    "month": 1
   },
   "O313000101": {
-    "normal_m3s": 0.348,
+    "normal_m3s": 0.372,
     "sample_size": 38,
-    "month": 12
+    "month": 1
   },
   "O301101001": {
-    "normal_m3s": 2.5885,
+    "normal_m3s": 2.4395,
     "sample_size": 148,
-    "month": 12
+    "month": 1
   },
   "O303101001": {
-    "normal_m3s": 5.654,
-    "sample_size": 116,
-    "month": 12
+    "normal_m3s": 5.544,
+    "sample_size": 122,
+    "month": 1
   },
   "O312102002": {
-    "normal_m3s": 14.406,
-    "sample_size": 126,
-    "month": 12
+    "normal_m3s": 17.428,
+    "sample_size": 130,
+    "month": 1
   },
   "O343000101": {
-    "normal_m3s": 0.049,
-    "sample_size": 24,
-    "month": 12
+    "normal_m3s": 0.097,
+    "sample_size": 22,
+    "month": 1
   },
   "O314101001": {
-    "normal_m3s": 29.623,
-    "sample_size": 150,
-    "month": 12
+    "normal_m3s": 32.2465,
+    "sample_size": 152,
+    "month": 1
   },
   "O340101002": {
-    "normal_m3s": 40.265,
-    "sample_size": 124,
-    "month": 12
+    "normal_m3s": 43.784,
+    "sample_size": 127,
+    "month": 1
   },
   "O347000101": {
-    "normal_m3s": 58.952,
+    "normal_m3s": 67.884,
     "sample_size": 47,
-    "month": 12
+    "month": 1
   },
   "O360102001": {
-    "normal_m3s": 67.794,
-    "sample_size": 38,
-    "month": 12
+    "normal_m3s": 71.347,
+    "sample_size": 40,
+    "month": 1
   },
   "O400101001": {
-    "normal_m3s": 86.733,
-    "sample_size": 70,
-    "month": 12
+    "normal_m3s": 102.691,
+    "sample_size": 74,
+    "month": 1
   },
   "O408101001": {
-    "normal_m3s": 152.476,
-    "sample_size": 82,
-    "month": 12
+    "normal_m3s": 180.1415,
+    "sample_size": 84,
+    "month": 1
   },
   "O384000201": {
-    "normal_m3s": 86.14,
-    "sample_size": 219,
-    "month": 12
+    "normal_m3s": 113.848,
+    "sample_size": 221,
+    "month": 1
   },
   "O499103001": {
-    "normal_m3s": 77.603,
+    "normal_m3s": 214.935,
     "sample_size": 2,
-    "month": 11
+    "month": 1
   },
   "O494101001": {
-    "normal_m3s": 154.549,
-    "sample_size": 76,
-    "month": 12
+    "normal_m3s": 198.075,
+    "sample_size": 80,
+    "month": 1
   },
   "O493101001": {
-    "normal_m3s": 140.2365,
-    "sample_size": 126,
-    "month": 12
+    "normal_m3s": 192.396,
+    "sample_size": 131,
+    "month": 1
   },
   "G410000301": {
-    "normal_m3s": 0.476,
-    "sample_size": 8,
-    "month": 12
+    "normal_m3s": 0.491,
+    "sample_size": 10,
+    "month": 1
   },
   "L001061001": {
-    "normal_m3s": 2.462,
-    "sample_size": 138,
-    "month": 12
+    "normal_m3s": 2.6945,
+    "sample_size": 140,
+    "month": 1
   },
   "L005063001": {
-    "normal_m3s": 8.53,
+    "normal_m3s": 10.167,
     "sample_size": 62,
-    "month": 12
+    "month": 1
   },
   "L001061101": {
-    "normal_m3s": 2.7314999999999996,
-    "sample_size": 108,
-    "month": 12
+    "normal_m3s": 2.908,
+    "sample_size": 110,
+    "month": 1
   },
   "L062061001": {
-    "normal_m3s": 66.49000000000001,
-    "sample_size": 36,
-    "month": 12
+    "normal_m3s": 83.962,
+    "sample_size": 38,
+    "month": 1
   },
   "L014061001": {
-    "normal_m3s": 30.3315,
-    "sample_size": 140,
-    "month": 12
+    "normal_m3s": 37.4075,
+    "sample_size": 144,
+    "month": 1
   },
   "L040061001": {
-    "normal_m3s": 55.255,
+    "normal_m3s": 67.645,
     "sample_size": 157,
-    "month": 12
+    "month": 1
   },
   "L040061002": {
-    "normal_m3s": 55.255,
+    "normal_m3s": 67.645,
     "sample_size": 157,
-    "month": 12
+    "month": 1
   },
   "L092061002": {
-    "normal_m3s": 90.52,
-    "sample_size": 105,
-    "month": 12
+    "normal_m3s": 107.41,
+    "sample_size": 110,
+    "month": 1
   },
   "L094061001": {
-    "normal_m3s": 97.5515,
-    "sample_size": 52,
-    "month": 12
+    "normal_m3s": 122.178,
+    "sample_size": 54,
+    "month": 1
   },
   "L144061001": {
-    "normal_m3s": 113.179,
-    "sample_size": 38,
-    "month": 12
+    "normal_m3s": 137.4245,
+    "sample_size": 40,
+    "month": 1
   },
   "L320061001": {
-    "normal_m3s": 145.44650000000001,
+    "normal_m3s": 175.67450000000002,
     "sample_size": 12,
-    "month": 12
+    "month": 1
   },
   "L140061001": {
-    "normal_m3s": 99.448,
-    "sample_size": 82,
-    "month": 12
+    "normal_m3s": 127.099,
+    "sample_size": 84,
+    "month": 1
   },
   "L720061001": {
-    "normal_m3s": 228.802,
-    "sample_size": 34,
-    "month": 12
+    "normal_m3s": 290.26149999999996,
+    "sample_size": 36,
+    "month": 1
   },
   "L320062001": {
-    "normal_m3s": 156.7385,
-    "sample_size": 136,
-    "month": 12
+    "normal_m3s": 192.7545,
+    "sample_size": 132,
+    "month": 1
   },
   "L700061001": {
-    "normal_m3s": 228.487,
-    "sample_size": 141,
-    "month": 12
+    "normal_m3s": 305.948,
+    "sample_size": 142,
+    "month": 1
   },
   "I535201001": {
-    "normal_m3s": 5.242,
+    "normal_m3s": 6.35,
     "sample_size": 86,
-    "month": 12
+    "month": 1
   },
   "V426401001": {
-    "normal_m3s": 19.233,
-    "sample_size": 117,
-    "month": 12
+    "normal_m3s": 17.292,
+    "sample_size": 120,
+    "month": 1
   },
   "V421401001": {
-    "normal_m3s": 3.081,
-    "sample_size": 150,
-    "month": 12
+    "normal_m3s": 2.662,
+    "sample_size": 154,
+    "month": 1
   },
   "M104161010": {
-    "normal_m3s": 3.599,
-    "sample_size": 106,
-    "month": 12
+    "normal_m3s": 6.241,
+    "sample_size": 112,
+    "month": 1
   },
   "M134161010": {
-    "normal_m3s": 28.415,
-    "sample_size": 66,
-    "month": 12
+    "normal_m3s": 42.819,
+    "sample_size": 68,
+    "month": 1
   },
   "M115161010": {
-    "normal_m3s": 14.761,
+    "normal_m3s": 23.02,
     "sample_size": 104,
-    "month": 12
+    "month": 1
   },
   "E635140201": {
-    "normal_m3s": 8.224,
-    "sample_size": 42,
-    "month": 12
+    "normal_m3s": 9.788499999999999,
+    "sample_size": 44,
+    "month": 1
   },
   "M153161010": {
-    "normal_m3s": 33.577,
-    "sample_size": 130,
-    "month": 12
+    "normal_m3s": 52.423,
+    "sample_size": 128,
+    "month": 1
   },
   "E635142002": {
-    "normal_m3s": 1.928,
-    "sample_size": 54,
-    "month": 12
+    "normal_m3s": 2.248,
+    "sample_size": 52,
+    "month": 1
   },
   "E635142601": {
-    "normal_m3s": 5.517,
-    "sample_size": 47,
-    "month": 12
+    "normal_m3s": 7.218999999999999,
+    "sample_size": 46,
+    "month": 1
   },
   "K520090010": {
-    "normal_m3s": 3.6555,
+    "normal_m3s": 0.2435,
     "sample_size": 8,
-    "month": 12
+    "month": 1
   },
   "K001002010": {
     "normal_m3s": 0.45,
@@ -1215,14 +1215,14 @@
     "month": 12
   },
   "O290002001": {
-    "normal_m3s": 543.546,
-    "sample_size": 6,
-    "month": 12
+    "normal_m3s": 278.341,
+    "sample_size": 8,
+    "month": 1
   },
   "O716151001": {
-    "normal_m3s": 84.62049999999999,
-    "sample_size": 8,
-    "month": 12
+    "normal_m3s": 61.758,
+    "sample_size": 10,
+    "month": 1
   },
   "K034000101": {
     "normal_m3s": 53.049,
@@ -1230,18 +1230,28 @@
     "month": 12
   },
   "B560010101": {
-    "normal_m3s": 254.139,
-    "sample_size": 2,
-    "month": 12
+    "normal_m3s": 300.709,
+    "sample_size": 8,
+    "month": 1
   },
   "O704000201": {
-    "normal_m3s": 0.039999999999999994,
+    "normal_m3s": 0.0455,
     "sample_size": 40,
-    "month": 12
+    "month": 1
   },
   "O312102201": {
-    "normal_m3s": 0.0155,
-    "sample_size": 36,
-    "month": 12
+    "normal_m3s": 0.021,
+    "sample_size": 38,
+    "month": 1
+  },
+  "V042000101": {
+    "normal_m3s": 211.088,
+    "sample_size": 2,
+    "month": 1
+  },
+  "K664090010": {
+    "normal_m3s": 99.851,
+    "sample_size": 2,
+    "month": 1
   }
 }
